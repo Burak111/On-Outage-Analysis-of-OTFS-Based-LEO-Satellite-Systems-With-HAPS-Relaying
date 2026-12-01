@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "On Outage Analysis of OTFS Based LEO-Satellite Systems With HAPS Relaying (code)"
+authors:
+  - family-names: "Çelebi"
+    given-names: "Burak Ahmet"
+  - family-names: "Akyol"
+    given-names: "Ömer Faruk"
+  - family-names: "Tedik Başaran"
+    given-names: "Semiha"
+  - family-names: "Hökelek"
+    given-names: "İbrahim"
+  - family-names: "Görçin"
+    given-names: "Ali"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "On Outage Analysis of OTFS Based LEO-Satellite Systems With HAPS Relaying"
+  authors:
+    - family-names: "Çelebi"
+      given-names: "Burak Ahmet"
+    - family-names: "Akyol"
+      given-names: "Ömer Faruk"
+    - family-names: "Tedik Başaran"
+      given-names: "Semiha"
+    - family-names: "Hökelek"
+      given-names: "İbrahim"
+    - family-names: "Görçin"
+      given-names: "Ali"
+  conference:
+    name: "2024 IEEE Future Networks World Forum (FNWF)"
+  start: 260
+  end: 265
+  year: 2024
+  doi: "10.1109/FNWF63303.2024.11028736"

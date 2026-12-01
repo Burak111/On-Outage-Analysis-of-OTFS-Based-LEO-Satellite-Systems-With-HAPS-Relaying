@@ -1,0 +1,10 @@
+# Simulation outputs
+results/
+
+# MATLAB
+*.asv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
